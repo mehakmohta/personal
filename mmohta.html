@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>mehak mohta</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fff;--text:#222;--muted:#6b6b6b;--line:#e5e5e5;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#161618;--text:#eee;--muted:#a0a0a5;--line:#333338}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#161618;--text:#eee;--muted:#a0a0a5;--line:#333338}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.7 "DM Sans",system-ui,sans-serif}
+.wrap{max-width:36rem;margin:auto;padding:2rem 1.25rem}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:.25rem 1.5rem}
+a{color:inherit;text-underline-offset:4px}
+nav a{text-decoration:none;color:var(--muted)}
+nav a[aria-current]{color:var(--text);text-decoration:underline}
+h1{font-weight:400;font-size:2.25rem;margin:4rem 0 1.5rem;text-align:center}
+ul{list-style:none;padding:0}
+li{padding:1rem 0;border-bottom:1px solid var(--line)}
+small{display:block;color:var(--muted)}
+.links{display:flex;flex-wrap:wrap;justify-content:center;gap:1.25rem;margin-top:2rem}
+[hidden]{display:none}
+
+.book-grid{
+  display:grid;
+  grid-template-columns:repeat(3, 1fr);
+  gap:1.5rem;
+  margin:2rem auto;
+  align-items:start;
+}
+
+.book{
+  text-align:center;
+}
+
+.book img{
+  width:100%;
+  max-width:150px;
+  aspect-ratio:2/3;
+  object-fit:cover;
+  transition:transform .25s ease;
+  display:block;
+  margin:auto;
+}
+
+.book img:hover{
+  transform:scale(1.06);
+}
+
+.book small{
+  margin-top:.65rem;
+  font-size:.8rem;
+}
+
+@media(max-width:400px){
+  .book-grid{
+    grid-template-columns:repeat(2, 1fr);
+  }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+<a href="#home">Home</a><a href="#work">Work</a><a href="#honours">Honours</a><a href="#essays">Essays</a>
+</nav>
+<main>
+<section data-page="home">
+<h1>mehak mohta</h1>
+<p>hi, i’m mehak from kolkata, calcutta international school'28. i’m working on projects related to transducers and photovoltaics, science communication, and aspire to work in deep tech. i’m also an avid reader, and an advocate for gender parity in science and technology. follow me on instagram @mmohta26</a>!</p>
+<div class="links">
+<a href="https://www.linkedin.com/in/mehakmohta/">linkedin</a><a href="https://github.com/mehakmohta">github</a><a href="https://www.instagram.com/mehakmohta">instagram</a><a href="mehakmoh@gmail.com">email</a>
+</div>
+</section>
+<section data-page="work" hidden>
+<h1>work</h1>
+<ul>
+<li>society of women engineers<small>2025 – present. leading stem outreach initiatives, promoting opportunities for young women in engineering, speaking at national conferences and events, and creating content to engage and connect students with the stem community.</small></li>
+<li>new york academy of sciences - transducer research<small>2026. conducted computational research on a dual-range optical sensing system that can distinguish between visible and near-infrared light.</small></li>
+<li>photovoltaics research<small>2026 - present (in progress — details to be shared upon publication).</small></li>
+<h1>fun stuff</h1>
+<ul>
+  <li>run my first half marathon (overambitious..expect a 10K)</li>
+  <li>publish a picture book i've written for my niece</li>
+  <li>read, read, and read some more <a href="#tbr">link to to-read list</a></li>
+</ul>
+</section>
+<section data-page="honours" hidden>
+<h1>honours + grades/test scores</h1>
+<ul>
+<li>invited speaker, we local pune<small>society of women engineers, 2026</small></li>
+</ul>
+<p>hopefully more coming soon! included grades/test scores to make this page look less empty haha</p>
+<ul>
+  <li>IGCSE: 8A*1A</small></li>
+  <li>SAT: 1540</small></li>
+</ul>
+</section>
+<section data-page="tbr" hidden>
+<h1>TBR - to be read</h1>
+<section data-page="tbr" hidden>
+<h1>TBR</h1>
+
+<div class="book-grid">
+
+  <div class="book">
+    <img src="1984.jpeg" alt="1984">
+    <small>1984 — George Orwell</small>
+  </div>
+
+  <div class="book">
+    <img src="phm_weir.jpeg" alt="Project Hail Mary">
+    <small>Project Hail Mary — Andy Weir</small>
+  </div>
+
+  <div class="book">
+    <img src="tdp_lim.jpg" alt="The Dragon's Promise">
+    <small>The Dragon's Promise — Elizabeth Lim</small>
+  </div>
+
+  <div class="book">
+    <img src="dune_herbert.jpeg" alt="Dune">
+    <small>Dune — Frank Herbert</small>
+  </div>
+
+  <div class="book">
+    <img src="rtw_baker.jpeg" alt="How to Rule the World">
+    <small>How to Rule the World — Theo Baker</small>
+  </div>
+
+  <div class="book">
+    <img src="tar_green.jpeg" alt="The Anthropocene Reviewed">
+    <small>The Anthropocene Reviewed — John Green</small>
+  </div>
+
+</div>
+</section>
+</section>
+<section data-page="essays" hidden>
+<h1>essays</h1>
+<p>coming soon!</p>
+</section>
+</main>
+</div>
+<script>
+function show(){
+  const pages=[...document.querySelectorAll('[data-page]')];
+  const id=pages.some(p=>p.dataset.page===location.hash.slice(1))?location.hash.slice(1):'home';
+  pages.forEach(p=>p.hidden=p.dataset.page!==id);
+  document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+}
+addEventListener('hashchange',show);
+show();
+</script>
+</body>
+</html>
